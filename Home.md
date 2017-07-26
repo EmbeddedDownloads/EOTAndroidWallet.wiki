@@ -2,7 +2,7 @@
 
 EOT Coins is a digital crypto currency used in the encryption of things applications. 
 
-BitVault® uses EOT Coins
+[BitVault](https://swissbankinyourpocket.com) uses EOT Coins
 The world’s first blockchain phone will use EOT coins for secure messaging, secure calling, securely storing your photos and videos in the Media Vault  and in the BitVault application store.
 
 The Encryption of Things
